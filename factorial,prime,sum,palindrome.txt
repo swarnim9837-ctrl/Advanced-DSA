@@ -1,0 +1,226 @@
+//FACTORIAL 
+
+
+#include <bits/stdc++.h>
+using namespace std;
+
+int factorial(int n)
+{
+    int fact=1;
+    for(int i=1; i<=n; i++)
+    
+    fact=fact*i;
+    
+	return fact;
+}
+int main()
+{
+    int a , f;
+    cin>>a;
+    f=factorial(a);
+    cout<<f;
+    return 0;
+}
+
+
+
+
+
+
+//prime or composite
+
+
+#include <iostream>
+using namespace std;
+
+void prime(int n)   
+{
+    if(n <= 1)
+    {
+        cout << "neither Prime nor Composite.";
+
+    }
+
+    int count = 0;
+
+    for(int i = 1; i <= n; i++)
+    {
+        if(n % i == 0)
+            count++;
+    }
+
+    if(count == 2)
+        cout << "Prime Number";
+    else
+        cout << "Composite Number";
+}
+
+int main()
+{
+    int num;
+    cin >> num;
+
+    prime(num); 
+
+    return 0;
+}
+
+
+
+
+
+
+
+
+//SUM OF DIGITS
+
+
+
+#include <bits/stdc++.h>
+using namespace std;
+
+void sumDigits(int n) 
+{
+    int sum = 0;
+    while(n > 0)
+    {
+      sum = sum + (n % 10);  
+      n = n / 10;          
+    }
+    cout << "Sum of digits = " << sum;
+}
+
+int main()
+{
+    int num;
+    cin >> num;
+    sumDigits(num);  
+    return 0;
+}
+
+
+
+
+
+
+
+//PALINDROME 
+
+
+#include <iostream>
+using namespace std;
+
+void palindrome(int n)
+{
+    int t = n;  
+    int r = 0,d;  
+
+    while(n > 0)
+    {
+        d = n % 10;     
+        r = r * 10 + d;  
+        n = n / 10; 
+    }
+
+    if(t == r)
+        cout << "Palindrome Number";
+    else
+        cout << "Not a Palindrome Number";
+}
+
+int main()
+{
+    int num;
+    cin >> num;
+
+    palindrome(num);
+    return 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

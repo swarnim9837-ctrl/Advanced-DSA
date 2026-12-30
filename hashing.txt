@@ -1,0 +1,212 @@
+//seperate chaining
+
+#include<iostream>
+#include<list>
+using namespace std;
+
+int main() {
+
+    list<int> table[10];
+
+    int arr[] = {15,25,35};
+
+    for(int i=0;i<3;i++) {
+        int index = arr[i] % 10;
+        table[index].push_back(arr[i]);
+    }
+
+    for(int i=0;i<10;i++) {
+        cout << i << " : ";
+
+        for(auto x : table[i])
+            cout << x << " ";
+
+        cout << endl;
+    }
+}
+
+
+
+
+//linear probing
+
+
+#include<iostream>
+using namespace std;
+
+int main() {
+    int hashTable[10];
+
+    for(int i=0;i<10;i++)
+        hashTable[i] = -1;
+
+    int arr[] = {23,43,13,27};
+
+    for(int i=0;i<4;i++) {
+        int key = arr[i];
+        int index = key % 10;
+
+        while(hashTable[index] != -1) {
+            index = (index + 1) % 10;
+        }
+
+        hashTable[index] = key;
+    }
+
+    for(int i=0;i<10;i++)
+        cout << i << " -> " << hashTable[i] << endl;
+}
+
+
+
+//quadratic probing
+
+
+#include<iostream>
+using namespace std;
+
+int main() {
+    int table[10];
+
+    for(int i=0;i<10;i++)
+        table[i] = -1;
+
+    int arr[] = {23,43,13};
+
+    for(int i=0;i<3;i++) {
+        int key = arr[i];
+        int index = key % 10;
+
+        int j = 1;
+
+        while(table[index] != -1) {
+            index = (key + j*j) % 10;
+            j++;
+        }
+
+        table[index] = key;
+    }
+
+    for(int i=0;i<10;i++)
+        cout << i << " -> " << table[i] << endl;
+}
+
+
+
+//Hashing Insert Code
+
+
+#include<iostream>
+using namespace std;
+
+int main() {
+
+    int h[10] = {-1};
+
+    int key = 25;
+
+    int index = key % 10;
+
+    h[index] = key;
+
+    cout << h[index];
+}
+
+
+
+//Searching Code
+
+
+#include<iostream>
+using namespace std;
+
+int main() {
+
+    int h[10] = {-1,-1,-1,-1,-1,25};
+
+    int key = 25;
+
+    int index = key % 10;
+
+    if(h[index] == key)
+        cout << "Found";
+    else
+        cout << "Not Found";
+}
+
+
+//Deletion Code
+
+
+#include<iostream>
+using namespace std;
+
+int main() {
+
+    int h[10] = {-1,-1,-1,-1,-1,25};
+
+    int key = 25;
+
+    int index = key % 10;
+
+    if(h[index] == key)
+        h[index] = -1;
+
+    cout << "Deleted";
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

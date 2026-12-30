@@ -1,0 +1,149 @@
+// ordered map
+
+
+#include<iostream>
+#include<map>
+using namespace std;
+
+int main() {
+
+    map<int,string> mp;
+
+    mp[1] = "Ram";
+    mp[2] = "Shyam";
+
+    for(auto x : mp) {
+        cout << x.first << " ";
+        cout << x.second << endl;
+    }
+}
+
+
+
+// unordered map
+
+
+#include<iostream>
+#include<unordered_map>
+using namespace std;
+
+int main() {
+
+    unordered_map<int,string> mp;
+
+    mp[1] = "Ram";
+    mp[2] = "Shyam";
+
+    for(auto x : mp)
+        cout << x.first << " " << x.second << endl;
+}
+
+
+
+// Sort by Key in Map
+
+#include<iostream>
+#include<map>
+using namespace std;
+
+int main() {
+
+    map<int,string> mp;
+
+    mp[3] = "Ram";
+    mp[1] = "Shyam";
+    mp[2] = "Mohan";
+
+    for(auto x : mp)
+        cout << x.first << " " << x.second << endl;
+}
+
+
+
+// Sort by Value in Map
+
+
+#include<iostream>
+#include<vector>
+#include<algorithm>
+using namespace std;
+
+int main() {
+
+    vector<pair<int,string>> v = {
+        {1,"Zara"},
+        {2,"Ram"},
+        {3,"Aman"}
+    };
+
+    sort(v.begin(), v.end());
+
+    for(auto x : v)
+        cout << x.first << " "
+             << x.second << endl;
+}
+
+
+// Custom Sorting in Map
+
+#include<iostream>
+#include<vector>
+#include<algorithm>
+using namespace std;
+
+int main() {
+
+    vector<pair<int,int>> v = {
+        {1,50},
+        {2,20},
+        {3,40}
+    };
+
+    sort(v.rbegin(), v.rend());
+
+    for(auto x : v)
+        cout << x.first << " "
+             << x.second << endl;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

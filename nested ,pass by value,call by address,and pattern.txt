@@ -1,0 +1,190 @@
+//NESTED FUNCTION
+
+// #include<bits/stdc++.h>
+// using namespace std;
+
+// int calculate();
+
+// int main()
+// {
+//     int c;
+//     c=calculate();
+//         cout<<"The sum of two no.s: "<<c;
+//         return 0;
+// }
+// int sum(int a,int b)
+// {
+//     return(a+b);
+// }
+// int calculate()
+// {
+//     int a,b,c;
+//     cin>>a>>b;
+//     c=sum(a,b);
+//     return c;
+// }
+
+
+
+
+
+//PASS BY VALUE
+
+// #include<bits/stdc++.h>
+// using namespace std;
+
+// int main()
+// {
+//     int a,b,c;
+//     cin>>a>>b;
+//     swap(a,b);
+//     cout<<"The value of the swapping are: ";
+//     return 0;
+// }
+// void swap(int a, int b)
+// {
+//     int t;
+//     t=a;
+//     a=b;
+//     b=t;
+//     cout<<"The swapping value are: "<<a<<b;
+// }
+
+
+
+
+
+
+
+//CALL BY ADDRESS
+
+
+// #include<bits/stdc++.h>
+//  using namespace std;
+//  void myswap(int *a , int *b);
+ 
+//  int main()
+//  {
+//     int a,b,c;
+//     cin>>a>>b;
+//     myswap(&a,&b);
+//     return 0;
+//  }
+ 
+//  void myswap(int *a , int *b)
+//  {
+//      int t;
+//      t=*a;
+//      *a=*b;
+//      *b=t;
+//      cout<<"the swaping values are : "<<*a<<" "<<*b;
+//  }
+
+
+
+
+
+
+
+
+//PATTERN USING FUNCTION 
+
+
+#include <bits/stdc++.h>
+using namespace std;
+
+void pattern(int n)
+{
+    for (int i = 1; i <= n; i++)
+    {
+        for (int j = 1; j <= i; j++)
+        {
+            cout << "*"<<" ";
+        }
+        cout << endl;
+    }
+}
+
+int main()
+{
+    int n;
+    cin >> n;
+
+    pattern(n);
+
+    return 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

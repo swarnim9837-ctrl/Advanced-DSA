@@ -1,0 +1,335 @@
+//value of string 
+
+
+// #include<bits/stdc++.h>
+// using namespace std;
+ 
+// int main()
+// {
+//     string s="Swarnim";
+//     cin>>s;
+//     cout<<s[0];
+//  return 0;
+// }
+
+
+
+
+//length of string
+
+
+
+//#include<bits/stdc++.h>
+//using namespace std;
+ 
+//int main()
+//{
+//    string s="Swarnim";
+//    int len =s.size();
+//    cout<<s[len-1];
+// return 0;
+//}
+
+
+//count the no. of character in string
+
+
+// #include<bits/stdc++.h>
+// using namespace std;
+ 
+// int main()
+// {
+//     string str="I am the best";
+//     cout<< str.size();
+//     return 0;
+// }
+
+
+
+
+
+
+//AB12@#asde3490
+
+
+// #include <bits/stdc++.h>
+// using namespace std;
+
+// int main()
+// {
+//     string str = "AB12@#asde3490";
+//     bool allAlpha = true;
+
+//     for(char c : str)
+//     {
+//         if(!isalpha(c))   // if any char is NOT alphabet
+//         {
+//             allAlpha = false;
+//             break;
+//         }
+//     }
+
+//     if(allAlpha)
+//         cout << "Length: " << str.length();
+//     else
+//         cout << "String contains non-alphabet characters";
+
+//     return 0;
+// }
+
+
+
+
+
+
+
+
+
+//SEARCH A STRING
+
+// #include <bits/stdc++.h>
+// using namespace std;
+
+// int main()
+// {
+//     string text, word;
+    
+//     cout << "Enter text: ";
+//     cin >> text;
+
+//     cout << "Enter word to search: ";
+//     cin >> word;
+    
+//     if(text == word){
+//         cout << "String found!" << endl;
+//     } else {
+//         cout << "String not found." << endl;
+//     }
+
+//     return 0;
+// }
+
+
+
+
+
+
+//REVERSE
+
+
+// #include <bits/stdc++.h>
+// using namespace std;
+
+// int main() {
+//     string str, rev = "";
+
+   
+//     cin >> str;  
+
+//     for (int i = str.length() - 1; i >= 0; i--) {
+//         rev += str[i];
+//     }
+
+//     cout << "Reversed string: " << rev;
+
+//     return 0;
+// }
+
+
+
+
+
+
+//SWAPPING
+
+
+// #include <bits/stdc++.h>
+// using namespace std;
+
+// int main() {
+//     string a, b;
+
+//     cout << "Enter first string: ";
+//     getline(cin, a);
+
+//     cout << "Enter second string: ";
+//     getline(cin, b);
+
+//     swap(a, b);
+
+//     cout << "After swapping:\n";
+//     cout << "First string: " << a << endl;
+//     cout << "Second string: " << b << endl;
+
+//     return 0;
+// }
+
+
+
+
+
+
+//sum of ASSCI value of name
+
+
+// #include <bits/stdc++.h>
+// using namespace std;
+
+// int main() {
+//     string name = "Swarnim";
+//     int sum = 0;
+
+//     for (int i = 0; i < name.length(); i++) {
+//         sum += name[i]; 
+//     }
+
+//     cout << "Sum of ASCII values: " << sum << endl;
+    
+//     if (sum%2==0)
+//     {
+//         cout<<"simple mame";
+//     }
+//     else
+//     {
+//         cout<<"complex name";
+//     }
+//     return 0;
+// }
+
+
+
+
+
+
+
+//SUM OF TWO DIGITS
+
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+    string num;
+    int sum = 0;
+
+    cin >> num;  
+
+    for (char c : num) {
+        if (isdigit(c)) {      
+            sum += c - '0';     
+        }
+    }
+
+    cout << "Sum of digits: " << sum << endl;
+
+    return 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

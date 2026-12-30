@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Hotel booking form</title>
+<style>
+
+
+body {
+    font-family: Arial;
+    background-color: #f2f2f2;
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+form {
+    background-color: white;
+    padding: 20px;
+    width: 400px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 10px gray;
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 6px;
+    margin-top: 5px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+</style>
+</head>
+<body align="center">
+    <form action="" style="border:2px solid black; width:500px; height: 540px; align-items: center;">
+        <h2>Hotel Booking Form</h2>
+
+        <label>Full Name:</label>
+        <input type="text" name="fullname" required>
+        <br/><br/>
+
+        <label>Last name</label>
+        <input type="text" name="last name" required>
+        <br/><br/>
+
+        <label>Email ID:</label>
+        <input type="email" name="email" required>
+        <br/><br/>
+
+
+        <label>Rate Quality:</label><br/>
+        <input type="radio" name="rating" value="Excellent"> Excellent
+        <input type="radio" name="rating" value="Good"> Good
+        <input type="radio" name="rating" value="Average"> Average
+        <input type="radio" name="rating" value="Poor"> Poor
+        <br/><br/>
+
+        <label>Would you recommend this hotel?</label><br/>
+        <input type="checkbox" name="recommend" value="yes"> Yes
+        <input type="checkbox" name="recommend" value="no"> No
+        <br/><br/>
+
+        <label>Additional Comments:</label><br/>
+        <textarea name="comments" rows="4" cols="40"></textarea>
+        <br/><br/>
+
+        <div class="buttons">
+            <input type="submit" value="Submit Feedback">
+            <input type="reset" value="Clear Form">
+        </div>
+    </form>
+</body>
+</html>
+
+
+
+
+
+

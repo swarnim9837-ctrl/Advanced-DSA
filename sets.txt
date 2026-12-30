@@ -1,0 +1,208 @@
+//Ordered Set
+
+#include<iostream>
+#include<set>
+using namespace std;
+
+int main() {
+
+    set<int> s;
+
+    s.insert(40);
+    s.insert(10);
+    s.insert(20);
+    s.insert(10);
+
+    for(auto x : s)
+        cout << x << " ";
+}
+
+
+
+//Unordered Set
+
+
+#include<iostream>
+#include<unordered_set>
+using namespace std;
+
+int main() {
+
+    unordered_set<int> s;
+
+    s.insert(40);
+    s.insert(10);
+    s.insert(20);
+
+    for(auto x : s)
+        cout << x << " ";
+}
+
+
+
+//SETS OPERATION
+
+//union
+
+
+#include<iostream>
+#include<set>
+using namespace std;
+
+int main() {
+
+    set<int> a = {1,2,3};
+    set<int> b = {3,4,5};
+
+    set<int> result;
+
+    result.insert(a.begin(), a.end());
+    result.insert(b.begin(), b.end());
+
+
+}
+
+
+
+
+//intersection
+
+
+for(auto x : a) {
+    if(b.find(x) != b.end())
+        cout << x << " ";
+}
+
+
+
+//difference
+
+
+for(auto x : a) {
+
+        if(b.find(x) == b.end())
+            cout << x << " ";
+    }
+
+
+
+//sorting ascending order
+
+
+#include<iostream>
+#include<set>
+using namespace std;
+
+int main() {
+
+    set<int> s;
+
+    s.insert(50);
+    s.insert(10);
+    s.insert(40);
+    s.insert(20);
+
+    cout << "Ascending Order : ";
+
+    for(auto x : s)
+        cout << x << " ";
+}
+
+
+
+
+//sorting decending order
+
+
+#include<iostream>
+#include<set>
+using namespace std;
+
+int main() {
+
+    set<int,greater<int>> s;
+
+    s.insert(50);
+    s.insert(10);
+    s.insert(40);
+    s.insert(20);
+
+    cout << "Ascending Order : ";
+
+    for(auto x : s)
+        cout << x << " ";
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
